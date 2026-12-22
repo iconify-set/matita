@@ -49,7 +49,7 @@ To render these icons in a Laravel app, install it alongside [Laravel Iconify AP
 | | |
 |---|---|
 | Iconify prefix | `matita` |
-| Icons | 440 |
+| Icons | 850 |
 | Deprecated icons | 0 (hidden by Iconify, still rendered) |
 | Author | [matita.dev](https://github.com/matita-dev/icons) |
 | License | [MIT](https://github.com/matita-dev/icons/blob/main/LICENSE) (`MIT`) |
